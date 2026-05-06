@@ -28,7 +28,7 @@ const Header = () => {
         <div className="sign-up">SignUp</div>
       </div>
       <div>
-        <button>UPLOAD</button>
+        <button className="button">UPLOAD</button>
       </div>
     </div>
   );

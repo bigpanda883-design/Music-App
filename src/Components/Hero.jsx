@@ -24,7 +24,7 @@ const Hero = () => {
             reach and engage fans across the world.
           </p>
         </div>
-        <div className="click"><button className="button">Upload your music for free</button></div>
+        <div className="click"><button className="button-4">Upload your music for free</button></div>
       </div>
     </div>
   );

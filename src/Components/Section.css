@@ -11,13 +11,13 @@
 .middle {
   width: 100%;
   height: 100%;
-  background-color: pink;
+  background-color: rgb(0, 0, 0);
   display: flex;
 }
 .left-1 {
   width: 25%;
   height: 120%;
-  background-color: rgb(14, 199, 190);
+  /* background-color: rgb(14, 199, 190); */
   display: flex;
   justify-content: start;
   align-items: center;
@@ -25,6 +25,11 @@
   position: static;
   overflow-y: scroll;
   gap: 10px;
+}
+@media (max-width: 480px) and (min-width: 320px) {
+  .left-1 {
+    display: none;
+  }
 }
 .Browsed {
   width: 100%;
@@ -39,7 +44,7 @@
 .box {
   width: 100%;
   height: 100%;
-  background: rgb(88, 120, 179);
+  background: rgb(0, 0, 0);
   display: flex;
   justify-content: center;
   align-items: center;
@@ -50,7 +55,7 @@
 .One {
   width: 90%;
   height: 100%;
-  background-color: rgb(23, 34, 189);
+  /* background-color: rgb(23, 34, 189); */
   color: #cecccc;
   font-size: 18px;
   gap: 30px;
@@ -58,7 +63,7 @@
 .left-box {
   width: 100%;
   height: 40%;
-  background-color: rgb(201, 84, 123);
+  /* background-color: rgb(201, 84, 123); */
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -66,12 +71,13 @@
 .center {
   width: 100%;
   height: 25vh;
-  background-color: rgb(51, 66, 148);
+  /* background-color: rgb(51, 66, 148); */
   color: #ffffff;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 20px;
+  border-bottom: 1px solid gray;
 }
 .top {
   width: 90%;
@@ -82,7 +88,7 @@
   flex-direction: column;
   font-size: 20px;
   gap: 20px;
-  background-color: #94c597;
+  /* background-color: #94c597; */
 }
 .h7 {
   color: #f9a825;
@@ -90,22 +96,22 @@
 .main-1 {
   width: 100%;
   height: 35%;
-  background-color: #781a94;
+  /* background-color: #781a94; */
 }
 .side {
   width: 100%;
   height: 100%;
-  background-color: rgb(8, 184, 102);
+  /* background-color: rgb(8, 184, 102); */
   display: flex;
   justify-content: center;
   align-items: center;
   flex-direction: column;
-  border-bottom: 1px solid gray;
+  
 }
 .div-2 {
   width: 100%;
   height: 9%;
-  background: rgb(36, 131, 33);
+  /* background: rgb(36, 131, 33); */
   color: #f9a825;
   font-size: 20px;
   display: flex;
@@ -122,7 +128,7 @@
 .genres-container {
   width: 90%;
   height: 100%;
-  background-color: rgb(185, 124, 124);
+  background-color: rgb(0, 0, 0);
   display: flex;
   align-items: center;
   gap: 3px;
@@ -131,7 +137,7 @@
 .nav-one {
   width: 100%;
   height: 15%;
-  background-color: rgb(165, 57, 57);
+  background-color: rgb(0, 0, 0);
   display: flex;
   justify-content: flex-start;
   align-items: center;
@@ -165,7 +171,7 @@
 .inside-img {
   width: 100%;
   height: 200%;
-  background-color: #07b10f;
+  background-color: #000000;
 }
 .right-2 {
   width: 75%;
@@ -176,28 +182,58 @@
   position: static;
   overflow-y: scroll;
 }
+@media (max-width: 480px) and (min-width: 320px) {
+  .right-2 {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+}
 .Trending {
   width: 100%;
   height: 4%;
-  /* background-color: rgb(201, 22, 22); */
+  background-color: rgb(0, 0, 0);
   color: #f9a825;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
+@media (max-width: 480px) and (min-width: 320px) {
+  .Trending {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
 .Trending-one {
   width: 100%;
   height: 10%;
-  /* background-color: rgb(16, 173, 16); */
+  background-color: rgb(0, 0, 0);
   color: #f9a825;
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+@media (max-width: 480px) and (min-width: 320px) {
+  .Trending-one{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 10px;
+  }
 }
 .span-one {
   color: white;
   font-size: 20px;
 }
+
 .img-1 {
   width: 100%;
   height: 50%;

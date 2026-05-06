@@ -2,7 +2,6 @@ import React from "react";
 import "./Section.css";
 import { FaPlay } from "react-icons/fa6";
 
-
 const Section = () => {
   return (
     <div className="section">
@@ -64,8 +63,7 @@ const Section = () => {
               </div>
             </div>
           </div>
-          <div className="inside-img">
-          </div>
+          <div className="inside-img"><img src="https://i.audiomack.com/banner-upsell.webp" alt="" /></div>
         </div>
         <div className="right-2">
           <div className="Trending">
@@ -76,45 +74,56 @@ const Section = () => {
             <section className="section-music">
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/zinoleesky/f66df36fca.webp?width=456"
-                  alt=""
-                />
-                <span className="play"><FaPlay /></span>
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/zinoleesky/f66df36fca.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
                 </article>
                 <span className="Name">Zinoleesky</span>
                 <span className="Name-2">Nostalgia</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/folapondis/94580a3d5a.webp?width=456"
-                  alt=""
-                />
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/folapondis/94580a3d5a.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
                 </article>
                 <span className="Name">FOLA</span>
                 <span className="Name-2">FINE TING(FINE $hit)</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/bella-shmurda/92e0203f25.webp?width=456"
-                  alt=""
-                />
-              </article>
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/bella-shmurda/92e0203f25.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Bella shmurda</span>
                 <span className="Name-2">Ara(600M)</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/ayomaff/2baf17f16e.webp?width=456"
-                  alt=""
-                />
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/ayomaff/2baf17f16e.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
                 </article>
                 <span className="Name">Ayo maff</span>
                 <span className="Name-2">Attact</span>
@@ -129,43 +138,57 @@ const Section = () => {
             <section className="section-music">
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/iampriesst/d36f848f21.webp?width=456"
-                  alt=""
-                />
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/iampriesst/d36f848f21.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
                 </article>
                 <span className="Name">priesst</span>
                 <span className="Name-2">KURIME TOO</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/kingpromise/b630a35e40.webp?width=456"
-                  alt=""
-                />
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/kingpromise/b630a35e40.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
                 </article>
                 <span className="Name">King promise</span>
                 <span className="Name-2">See what We#'ve Done</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/omah-lay/d665f341af.webp?width=456"
-                  alt=""
-                /></article>
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/omah-lay/d665f341af.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Bella shmurda</span>
                 <span className="Name-2">Ara(600M)</span>
               </div>
               <div className="music-one">
                 <article className="input-play">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/evadolee/f8d252366e.webp?width=456"
-                  alt=""
-                /></article>
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/evadolee/f8d252366e.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Ayo maff</span>
                 <span className="Name-2">Attact</span>
               </div>
@@ -177,11 +200,13 @@ const Section = () => {
           <div className="img-1">
             <section className="section-music">
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/verified-hh/f601b7f7cb.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/verified-hh/f601b7f7cb.webp?width=456"
+                    alt=""
+                  />
+                </article>
                 <span className="Name">Verified:Hip-Hop</span>
                 <span className="Name-3">
                   Youngboy Never Broke Again, Kodak Black, Lil Baby, Gunna,
@@ -189,33 +214,48 @@ const Section = () => {
                 </span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/verified-afrobeats/f938cfb238.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/verified-afrobeats/f938cfb238.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Verified:Afrosounds</span>
                 <span className="Name-3">
                   Press play on the best & biggest sounds out of Africa 🌍
                 </span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/verified-rnb/10a50bcd64.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/verified-rnb/10a50bcd64.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Verified:R&B</span>
                 <span className="Name-3">
                   Fridayy, Kehlani, Brent Faiyaz & more!
                 </span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/verified-pop/e5ce526e8c.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/verified-pop/e5ce526e8c.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Verified:pop</span>
                 <span className="Name-3">
                   Hot pop & future hits! Tap in now.
@@ -230,38 +270,58 @@ const Section = () => {
           <div className="img-1">
             <section className="section-music">
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/bella-shmurda/92e0203f25.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/bella-shmurda/92e0203f25.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Bella shmurda</span>
                 <span className="Name-2">Ara(600M)</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/zinoleesky/f66df36fca.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/zinoleesky/f66df36fca.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Zinoleesky</span>
                 <span className="Name-2">Nostalgia</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/wizkid/1d75cffe36.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/wizkid/1d75cffe36.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Wizkid&Asake</span>
                 <span className="Name-2">Jogodo</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/ayomaff/2baf17f16e.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/ayomaff/2baf17f16e.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Ayo maff</span>
                 <span className="Name-2">Attact</span>
               </div>
@@ -274,38 +334,58 @@ const Section = () => {
           <div className="img-1">
             <section className="section-music">
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/omah-lay/d665f341af.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/omah-lay/d665f341af.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Omah lay</span>
                 <span className="Name-2">CLARITY OF MIND</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/evadolee/f8d252366e.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/evadolee/f8d252366e.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Evado</span>
                 <span className="Name-2">Promise land</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/seyivibezmusic/2a0cf51cca.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/seyivibezmusic/2a0cf51cca.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Seyi</span>
                 <span className="Name-2">fuji MOTO</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/folapondis/0e26eff7c5.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/folapondis/0e26eff7c5.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">FOLA</span>
                 <span className="Name-2">catharsis</span>
               </div>
@@ -352,38 +432,58 @@ const Section = () => {
           <div className="img-1">
             <section className="section-music">
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/yankyfoundation/5b0000f7de.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/yankyfoundation/5b0000f7de.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Lucky fresh</span>
                 <span className="Name-3">Arise cover</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/Qwamestars/071c325c57.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/Qwamestars/071c325c57.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">DJ Elismart</span>
                 <span className="Name-3">Best of DJ Elismart & asake,foc</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/babatundeelijah72/01df42b199.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/babatundeelijah72/01df42b199.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Qwame Stars</span>
                 <span className="Name-3">On My Way Feat.Cojo Rae</span>
               </div>
               <div className="music-one">
-                <img
-                  className="img-music"
-                  src="https://i.audiomack.com/luckyfresh-1/ceddef0283.webp?width=456"
-                  alt=""
-                />
+                <article className="input-play">
+                  <img
+                    className="img-music"
+                    src="https://i.audiomack.com/luckyfresh-1/ceddef0283.webp?width=456"
+                    alt=""
+                  />
+                  <span className="play">
+                    <FaPlay />
+                  </span>
+                </article>
                 <span className="Name">Yanky Foundation</span>
                 <span className="Name-3">BIG JAY Happy-Birthday</span>
               </div>
